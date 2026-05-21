@@ -7,6 +7,7 @@ solo, using **Claude Code** as my primary engineering interface.
 
 - **[photoreborn-ai](https://github.com/Alexander-Kz/photoreborn-ai)** — production Telegram AI photo-restoration SaaS. 10 releases, real paying customers via Robokassa; async Python + PostgreSQL with RLS + Docker. *Sunset in 2026 after the market commoditized.*
 - **[video-layer-skill](https://github.com/Alexander-Kz/video-layer-skill)** — multi-agent Claude Code skill that turns a voiceover MP3 into a full whiteboard-explainer video. Brief-on-disk + SHA256 verification, gated two-wave generation, vision-review loops. In daily production use.
+- **[video-final-pack-skill](https://github.com/Alexander-Kz/video-final-pack-skill)** — Claude Code skill for YouTube release packaging. 15-phase pipeline, hybrid Chrome-DevTools-Protocol thumbnail rendering with a paid-API fallback, budget governance.
 - **[audio-process-skill](https://github.com/Alexander-Kz/audio-process-skill)** — voice-aware audio pipeline as a Claude Code skill. Calibrated per-voice tempo/pause normalization with an auto-registered JSON preset registry.
 - **[vedic-astro-calculator](https://github.com/Alexander-Kz/vedic-astro-calculator)** — offline Vedic astrology desktop app. Swiss Ephemeris, 33K-city offline database, historical timezone resolution, macOS `.app` / `.dmg`.
 - **[breathing-trainer-pwa](https://github.com/Alexander-Kz/breathing-trainer-pwa)** — full-stack offline-first PWA. React 19 + Express + Workbox + bcrypt.
